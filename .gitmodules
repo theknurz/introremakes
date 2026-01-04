@@ -1,0 +1,3 @@
+[submodule "intro_supplex/leinwand"]
+	path = intro_supplex/leinwand
+	url = git@github.com:theknurz/leinwand.git
